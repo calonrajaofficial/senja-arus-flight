@@ -6,15 +6,15 @@ window.SA = window.SA || {};
 SA.missions = (function () {
   // from, to, cargo, kg, minutes of light, monsoon index (-1 = clear dusk)
   var SORTIES = [
-    { from: "terang",  to: "sawah",   cargo: "Letters for Sawah Langit",   kg: 6,  light: 150, monsoon: -1, note: "First light. Learn the ribbons." },
-    { from: "sawah",   to: "lonceng", cargo: "Fever medicine, 12 vials",   kg: 9,  light: 145, monsoon: -1, note: "The bells ring truer than the compass." },
-    { from: "lonceng", to: "kabut",   cargo: "A midwife's letters",        kg: 5,  light: 140, monsoon: 0,  note: "MONSOON I — Kabut Rendah closes early." },
-    { from: "kabut",   to: "arus",    cargo: "Quinine and seed rice",      kg: 14, light: 140, monsoon: -1, note: "Heavy. The wing answers slowly." },
-    { from: "arus",    to: "senja",   cargo: "Lamp oil and news",          kg: 11, light: 135, monsoon: -1, note: "Climb into the sun to charge." },
-    { from: "senja",   to: "pulang",  cargo: "Medicine before dark",       kg: 8,  light: 130, monsoon: 1,  note: "MONSOON II — divert or push?" },
-    { from: "pulang",  to: "sawah",   cargo: "Everyone's replies",         kg: 7,  light: 130, monsoon: -1, note: "Paper is light; promises are not." },
-    { from: "sawah",   to: "arus",    cargo: "Insulin in a clay jar",      kg: 10, light: 125, monsoon: -1, note: "Keep her level. Keep her kind." },
-    { from: "arus",    to: "senja",   cargo: "The last letters of the day",kg: 6,  light: 120, monsoon: 2,  note: "MONSOON III — deliver before dark." }
+    { from: "terang",  to: "sawah",   cargo: "Letters for Sawah Langit",   kg: 6,  light: 240, monsoon: -1, note: "First light. Learn the ribbons." },
+    { from: "sawah",   to: "lonceng", cargo: "Fever medicine, 12 vials",   kg: 9,  light: 235, monsoon: -1, note: "The bells ring truer than the compass." },
+    { from: "lonceng", to: "kabut",   cargo: "A midwife's letters",        kg: 5,  light: 230, monsoon: 0,  note: "MONSOON I — Kabut Rendah closes early." },
+    { from: "kabut",   to: "arus",    cargo: "Quinine and seed rice",      kg: 14, light: 230, monsoon: -1, note: "Heavy. The wing answers slowly." },
+    { from: "arus",    to: "senja",   cargo: "Lamp oil and news",          kg: 11, light: 225, monsoon: -1, note: "Climb into the sun to charge." },
+    { from: "senja",   to: "pulang",  cargo: "Medicine before dark",       kg: 8,  light: 255, monsoon: 1,  note: "MONSOON II — divert or push?" },
+    { from: "pulang",  to: "sawah",   cargo: "Everyone's replies",         kg: 7,  light: 300, monsoon: -1, note: "Paper is light; promises are not." },
+    { from: "sawah",   to: "arus",    cargo: "Insulin in a clay jar",      kg: 10, light: 215, monsoon: -1, note: "Keep her level. Keep her kind." },
+    { from: "arus",    to: "senja",   cargo: "The last letters of the day",kg: 6,  light: 210, monsoon: 2,  note: "MONSOON III — deliver before dark." }
   ];
   // 27 wind-gates: 3 per sortie, placed along the route with a listening detour.
   function gatesFor(sortieIndex, islands) {

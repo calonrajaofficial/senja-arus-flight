@@ -13,6 +13,7 @@ SA.islands = (function () {
     { id: "senja",   name: "Senja Terakhir",x: 3000, y: 8200,  alt: 860, r: 620, hue: 58,  lacks: "medicine before dark",       runway: 200 },
     { id: "pulang",  name: "Pulang",       x: -3200, y: 8800,  alt: 700, r: 760, hue: 92,  lacks: "everyone's replies",         runway: 95 }
   ];
+  ISLANDS.forEach(function (s) { s.x *= 0.72; s.y *= 0.72; }); // compact archipelago: a sortie fits the light
   function byId(id) { for (var i = 0; i < ISLANDS.length; i++) if (ISLANDS[i].id === id) return ISLANDS[i]; return ISLANDS[0]; }
   function nearest(x, y) {
     var best = null, bd = 1e18;

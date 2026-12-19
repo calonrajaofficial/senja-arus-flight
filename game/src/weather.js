@@ -12,8 +12,8 @@ SA.weather = (function () {
   function front(index, t) {
     if (index < 0) return null;
     var m = MONSOONS[index];
-    return { name: m.name, x: m.x + Math.sin(t * 0.01 + index) * 500 - t * m.drift * 0.4,
-             y: m.y + Math.cos(t * 0.008 + index * 2) * 400, r: m.r, wind: m.wind, rain: m.rain };
+    return { name: m.name, x: m.x * 0.72 + Math.sin(t * 0.01 + index) * 500 - t * m.drift * 0.4,
+             y: m.y * 0.72 + Math.cos(t * 0.008 + index * 2) * 400, r: m.r, wind: m.wind, rain: m.rain };
   }
   // 0 = clear dusk, 1 = inside the front. Drives rain, turbulence, solar shadow.
   function intensity(index, t, x, y) {
